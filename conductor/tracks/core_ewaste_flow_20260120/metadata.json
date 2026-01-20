@@ -1,0 +1,8 @@
+{
+  "track_id": "core_ewaste_flow_20260120",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-01-20T22:58:28Z",
+  "updated_at": "2026-01-20T22:58:28Z",
+  "description": "Build the core end-to-end flow with a focus on E-Waste: Image upload, classification into specific item types (especially electronics), and map-based display of the nearest recycling centers."
+}
