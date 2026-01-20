@@ -13,7 +13,7 @@
 - [x] Task: Implement Image Upload API f65dc1f
     - [ ] Write tests for image upload endpoint
     - [ ] Implement endpoint to receive and store images temporarily
-- [ ] Task: Integrate Vision Model for E-Waste
+- [x] Task: Integrate Vision Model for E-Waste a0e6a35
     - [ ] Write tests for classification logic (mocking model calls)
     - [ ] Implement integration with a vision model (e.g., pre-trained MobileNet or Cloud API)
     - [ ] Optimize classification for electronics categories (e.g., phones, monitors, batteries)
