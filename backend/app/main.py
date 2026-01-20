@@ -1,8 +1,10 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
 import os
 import shutil
+from app.services.vision import VisionService
 
 app = FastAPI()
+vision_service = VisionService()
 
 UPLOAD_DIR = "uploads"
 if not os.path.exists(UPLOAD_DIR):
@@ -26,8 +28,10 @@ async def upload_image(file: UploadFile = File(...)):
     with open(file_path, "wb") as buffer:
         shutil.copyfileobj(file.file, buffer)
         
+    classification = vision_service.classify(file_path)
+        
     return {
         "filename": file.filename,
-        "message": f"File {file.filename} successfully uploaded",
-        "content_type": file.content_type
+        "message": f"File {file.filename} successfully uploaded and classified",
+        "classification": classification
     }

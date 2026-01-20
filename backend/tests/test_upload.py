@@ -20,7 +20,10 @@ def test_upload_image():
         assert "filename" in data
         assert data["filename"] == "test_image.jpg"
         assert "message" in data
-        assert "successfully uploaded" in data["message"]
+        assert "classified" in data["message"]
+        assert "classification" in data
+        assert data["classification"]["label"] == "smartphone"
+        assert data["classification"]["category"] == "electronics"
     finally:
         if os.path.exists(file_path):
             os.remove(file_path)
