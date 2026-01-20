@@ -9,15 +9,15 @@
     - [x] Create a basic landing page shell
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding & Backend Skeleton' (Protocol in workflow.md) 9e51be9
 
-## Phase 2: Core E-Waste Classification
+## Phase 2: Core E-Waste Classification [checkpoint: 25c2fd7]
 - [x] Task: Implement Image Upload API f65dc1f
-    - [ ] Write tests for image upload endpoint
-    - [ ] Implement endpoint to receive and store images temporarily
+    - [x] Write tests for image upload endpoint
+    - [x] Implement endpoint to receive and store images temporarily
 - [x] Task: Integrate Vision Model for E-Waste a0e6a35
-    - [ ] Write tests for classification logic (mocking model calls)
-    - [ ] Implement integration with a vision model (e.g., pre-trained MobileNet or Cloud API)
-    - [ ] Optimize classification for electronics categories (e.g., phones, monitors, batteries)
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core E-Waste Classification' (Protocol in workflow.md)
+    - [x] Write tests for classification logic (mocking model calls)
+    - [x] Implement integration with a vision model (e.g., pre-trained MobileNet or Cloud API)
+    - [x] Optimize classification for electronics categories (e.g., phones, monitors, batteries)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Core E-Waste Classification' (Protocol in workflow.md) 25c2fd7
 
 ## Phase 3: Location & Center Search
 - [ ] Task: Implement Geolocation Search
