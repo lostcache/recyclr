@@ -10,7 +10,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Scaffolding & Backend Skeleton' (Protocol in workflow.md) 9e51be9
 
 ## Phase 2: Core E-Waste Classification
-- [ ] Task: Implement Image Upload API
+- [x] Task: Implement Image Upload API f65dc1f
     - [ ] Write tests for image upload endpoint
     - [ ] Implement endpoint to receive and store images temporarily
 - [ ] Task: Integrate Vision Model for E-Waste
