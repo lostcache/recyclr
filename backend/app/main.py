@@ -2,9 +2,11 @@ from fastapi import FastAPI, UploadFile, File, HTTPException
 import os
 import shutil
 from app.services.vision import VisionService
+from app.services.recycling import RecyclingService
 
 app = FastAPI()
 vision_service = VisionService()
+recycling_service = RecyclingService()
 
 UPLOAD_DIR = "uploads"
 if not os.path.exists(UPLOAD_DIR):
@@ -17,6 +19,11 @@ def read_root():
 @app.get("/health")
 def read_health():
     return {"status": "ok"}
+
+@app.get("/centers")
+def get_centers(lat: float, lon: float, item_type: str):
+    centers = recycling_service.search_centers(lat, lon, item_type)
+    return centers
 
 @app.post("/upload")
 async def upload_image(file: UploadFile = File(...)):
