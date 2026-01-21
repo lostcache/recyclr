@@ -19,13 +19,13 @@
     - [x] Optimize classification for electronics categories (e.g., phones, monitors, batteries)
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Core E-Waste Classification' (Protocol in workflow.md) 25c2fd7
 
-## Phase 3: Location & Center Search
+## Phase 3: Location & Center Search [checkpoint: e75d4d4]
 - [x] Task: Implement Geolocation Search d978ae5
-    - [ ] Write tests for location-to-center search logic
-    - [ ] Integrate a mock or initial database of E-Waste recycling centers
-    - [ ] Implement API endpoint to find centers by latitude/longitude and item type
+    - [x] Write tests for location-to-center search logic
+    - [x] Integrate a mock or initial database of E-Waste recycling centers
+    - [x] Implement API endpoint to find centers by latitude/longitude and item type
 - [x] Task: Create Map Results UI c5d7a8c
-    - [ ] Write tests for the results display component
-    - [ ] Integrate a map library (e.g., MapLibre or Leaflet)
-    - [ ] Display recycling centers as markers on the map
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Location & Center Search' (Protocol in workflow.md)
+    - [x] Write tests for the results display component
+    - [x] Integrate a map library (e.g., MapLibre or Leaflet)
+    - [x] Display recycling centers as markers on the map
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Location & Center Search' (Protocol in workflow.md) e75d4d4
