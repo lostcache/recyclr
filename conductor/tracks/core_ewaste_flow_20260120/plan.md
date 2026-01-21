@@ -24,7 +24,7 @@
     - [ ] Write tests for location-to-center search logic
     - [ ] Integrate a mock or initial database of E-Waste recycling centers
     - [ ] Implement API endpoint to find centers by latitude/longitude and item type
-- [ ] Task: Create Map Results UI
+- [x] Task: Create Map Results UI c5d7a8c
     - [ ] Write tests for the results display component
     - [ ] Integrate a map library (e.g., MapLibre or Leaflet)
     - [ ] Display recycling centers as markers on the map
